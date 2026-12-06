@@ -1,13 +1,13 @@
 {% set name = "numthreads" %}
-{% set version = "0.6.1" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/numthreads-{{ version }}.tar.gz
-  sha256: d20581d29439ea1bb1469f824744627f9664ea62d390317e27c4d6d5e55d5548
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/numthreads-{{ version }}.tar.gz
+  sha256: ffed5517b8e90c4c9b558c1010ef42b10c3ec76aec3b744f732d05f6d7bce24f
 
 build:
   entry_points:
